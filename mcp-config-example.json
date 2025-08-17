@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "pptxgenjs-stdio": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": "/path/to/mypoint-mcp",
+      "env": {}
+    },
+    "pptxgenjs-streamable": {
+      "command": "node",
+      "args": ["dist/index.js", "--mode=streamable", "--port=3000"],
+      "cwd": "/path/to/mypoint-mcp",
+      "env": {},
+      "transport": {
+        "type": "streamable",
+        "url": "http://localhost:3000/mcp"
+      }
+    },
+    "pptxgenjs-sse": {
+      "command": "node",
+      "args": ["dist/index.js", "--mode=sse", "--port=3001"],
+      "cwd": "/path/to/mypoint-mcp",
+      "env": {},
+      "transport": {
+        "type": "sse",
+        "url": "http://localhost:3001/sse"
+      }
+    }
+  }
+}
